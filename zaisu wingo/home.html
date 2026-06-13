@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wingo - PYQ Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <div class="logo">Wingo</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Exams</a>
+            <a href="#">Subjects</a>
+            <a href="#">Features</a>
+            <a href="#">About Us</a>
+        </nav>
+
+        <a href="#" class="login-btn">Login / Sign Up</a>
+        <button id="themeBtn" onclick="toggleTheme()">
+    🌙 Dark Mode
+</button>
+    </header>
+
+    <!-- Hero Section -->
+<script>
+function toggleTheme() {
+
+    document.body.classList.toggle("dark-mode");
+
+    let btn = document.getElementById("themeBtn");
+
+    if(document.body.classList.contains("dark-mode")){
+        btn.innerHTML = "☀️ Light Mode";
+    }
+    else{
+        btn.innerHTML = "🌙 Dark Mode";
+    }
+
+}
+</script>
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>
+                Practice Smarter,<br>
+                <span>Score Higher!</span>
+            </h1>
+
+            <p>
+                Access previous year questions of various exams
+                and boost your preparation.
+            </p>
+
+            <a href="#" class="start-btn">
+                Start Practicing Now →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Student">
+        </div>
+
+    </section>
+
+    <!-- Exams Section -->
+
+    <section class="exams">
+
+        <h2>Popular Exams</h2>
+
+        <div class="exam-grid">
+
+            <div class="exam-card">
+                <h3>JEE Main</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+            <div class="exam-card">
+                <h3>NEET</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+            <div class="exam-card">
+                <h3>CUET</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+            <div class="exam-card">
+                <h3>SSC CGL</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+            <div class="exam-card">
+                <h3>UPSC</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+            <div class="exam-card">
+                <h3>GATE</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+            <div class="exam-card">
+                <h3>CAT</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+            <div class="exam-card">
+                <h3>NDA</h3>
+                <p>Solve PYQs</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <h2>Why Choose Wingo?</h2>
+
+        <div class="feature-boxes">
+
+            <div class="feature">
+                <h3>Exam-wise PYQs</h3>
+                <p>Questions arranged according to exams.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Year-wise Papers</h3>
+                <p>Practice previous year papers easily.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Subject-wise Practice</h3>
+                <p>Improve concepts chapter by chapter.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Free Access</h3>
+                <p>Study anytime without extra cost.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Banner -->
+
+    <section class="banner">
+        <h2>Start Your Preparation Today!</h2>
+        <p>Practice PYQs and achieve your dream college.</p>
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <h3>Wingo</h3>
+        <p>Practice PYQs. Score Higher.</p>
+        <br>
+        <p>© 2026 Wingo. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
